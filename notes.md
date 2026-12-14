@@ -28,3 +28,5 @@ console.log("Updating barcode:", {
   shelf:data.shelf
 });
 that will show the payload 
+
+<!-- the oone bug that i worry about would be about the third task it can be done through so many ways for example PASS one leading slash for this instance it was correct because it was only one forward slash if it were double // slashed then it would fail   -->
